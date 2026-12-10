@@ -172,7 +172,7 @@ export const projects: Project[] = [
       href: "https://github.com/open-rms/openRMS-Beacon/releases",
       label: "for Linux and Windows (pre-release)",
     },
-    group: "apps",
+    group: "radio",
     summary:
       "A small agent for sysops that runs as a service next to your rig: it reads the frequency from rigctld (read-only), keeps your Atlas listing live, syncs your channels, and lets you mark a gateway down for repair. Command line, terminal UI and a tray icon with a window.",
     license: "MIT",
