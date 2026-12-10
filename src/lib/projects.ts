@@ -164,6 +164,24 @@ export const projects: Project[] = [
     live: true,
   },
   {
+    folder: "openRMS-Beacon",
+    name: "Beacon",
+    artifact: "openrms-beacon",
+    repo: "https://github.com/open-rms/openRMS-Beacon",
+    download: {
+      href: "https://github.com/open-rms/openRMS-Beacon/releases",
+      label: "for Linux and Windows (pre-release)",
+    },
+    group: "apps",
+    summary:
+      "A small agent for sysops that runs as a service next to your rig: it reads the frequency from rigctld (read-only), keeps your Atlas listing live, syncs your channels, and lets you mark a gateway down for repair. Command line, terminal UI and a tray icon with a window.",
+    license: "MIT",
+    status: "alpha",
+    stack: "Rust",
+    host: "atlas.openrms.dev/beacon",
+    live: true,
+  },
+  {
     folder: "openRMS-Exchange",
     name: "Exchange",
     artifact: "openrms-exchange",
