@@ -41,7 +41,7 @@ export const groups: { id: Group; title: string; blurb: string }[] = [
   {
     id: "apps",
     title: "Related apps",
-    blurb: "Station-side tools that use openRMS services and run on your own hardware.",
+    blurb: "Standalone tools for your own station and radios.",
   },
   {
     id: "foundations",
@@ -161,6 +161,19 @@ export const projects: Project[] = [
     status: "alpha",
     stack: "Go",
     host: "rigctlweb.openrms.dev",
+    live: true,
+  },
+  {
+    folder: "kerchunk",
+    name: "Kerchunk",
+    repo: "https://github.com/ATCUSA/kerchunk",
+    group: "apps",
+    summary:
+      "A web programmer for Motorola GR1225 and R1225 repeaters. Reads, edits, writes and verifies the repeater over a USB cable from Chrome or Edge, with nothing to install and no Motorola software. Used on a real 444-474 MHz GR1225; other models are untested.",
+    license: "GPL-3.0",
+    status: "alpha",
+    stack: "JavaScript, Web Serial",
+    host: "kerchunk.openrms.dev",
     live: true,
   },
   {
